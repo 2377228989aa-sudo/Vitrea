@@ -1,0 +1,17 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+
+# Signing keys — never commit
+*.keystore
+*.jks
+keystore.properties
+
+# Local backups
+backups/
+*-backup.apk

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- v4.3 share sheet: rendered pixel art in cacheDir/shared -->
+    <cache-path name="shared" path="shared/" />
+    <!-- v4.4 share a history poster straight from private storage -->
+    <files-path name="history" path="history/" />
+</paths>
